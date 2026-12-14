@@ -1,0 +1,29 @@
+{
+  "name": "validon-mcp-server",
+  "version": "1.0.0",
+  "description": "Serveur MCP officiel de Validon (validon.fr) — Recherche de professionnels recommandés par bouche-à-oreille connecté et mise en relation assistée par IA",
+  "homepage": "https://validon.fr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Validon-fr/validon-mcp.git"
+  },
+  "main": "index.js",
+  "bin": {
+    "validon-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "validon",
+    "artisans",
+    "devis",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "author": "Validon (contact@validon.fr)",
+  "license": "MIT"
+}
